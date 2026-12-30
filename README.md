@@ -61,3 +61,7 @@ ROC AUC for predicting a tag, with 3-fold cross-validation that keeps each poet 
 - The dataset has no dates. Trend charts need a `poet_years.csv` file (`Poet,birth_year`), and no trend results are reported here.
 - Rhyme detection uses US English pronunciations.
 - The poem generator has not yet been tested with a full training run. Generated text may repeat lines from the training poems.
+
+https://github.com/user-attachments/assets/6a79d621-321d-4201-9285-e0b3db2fe775
+
+
