@@ -62,6 +62,10 @@ ROC AUC for predicting a tag, with 3-fold cross-validation that keeps each poet 
 - Rhyme detection uses US English pronunciations.
 - The poem generator has not yet been tested with a full training run. Generated text may repeat lines from the training poems.
 
-https://github.com/user-attachments/assets/6a79d621-321d-4201-9285-e0b3db2fe775
+
+
+https://github.com/user-attachments/assets/2d95292f-d7fe-47f4-a8c0-2b26b77cd77c
+
+
 
 
